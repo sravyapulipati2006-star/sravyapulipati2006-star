@@ -1,60 +1,82 @@
-Hi, I'm Sravya! 👋
+Hi, I'm Sravya Pulipati! 👋
 
-Aspiring AI/ML Developer | AI Enthusiast | Software Developer
+🎓 Computer Science Engineering Student | Aspiring AI/ML Developer
 
-Welcome to my GitHub profile! I'm passionate about Artificial Intelligence, Machine Learning, and building innovative software applications that solve real-world problems.
+I'm a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, and building practical software applications that solve real-world problems.
 
-I enjoy exploring emerging technologies, developing AI-powered solutions, and continuously expanding my technical knowledge through hands-on projects.
+I enjoy exploring AI technologies, developing intelligent applications, and learning new tools and technologies. My goal is to grow as an AI/ML professional and contribute to innovative technology solutions.
 
----
+👩‍💻 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💡 Passionate about building AI-powered applications.
+- 🚀 Interested in solving real-world problems through technology.
+- 📚 Continuously learning and improving my technical skills.
+- 🌍 Aspiring to build an international career in AI/ML.
+
+🛠️ Technical Skills
+
+Programming Languages
+
+- Python
+- SQL
+
+AI & Machine Learning
+
+- Machine Learning
+- Natural Language Processing (NLP)
+- Generative AI
+- AI-powered Applications
+
+Data Science & Analytics
+
+- NumPy
+- Pandas
+- Data Analysis
+- Data Visualization
+
+Development Tools & Technologies
+
+- Streamlit
+- Flutter
+- Git
+- GitHub
+- MySQL
+- Plotly
 
 🚀 Featured Projects
 
-- 🔹 "AI Hub – Multi-functional AI Assistant" (https://github.com/sravyapulipati2006-star/AI-Hub)
-- 🔹 "Resume–Job Matching Tool" (https://github.com/sravyapulipati2006-star/Resume-Job-Matching-Tool)
-- 🔹 "Personal Finance Chatbot" (https://github.com/sravyapulipati2006-star/PersonalFinanceChatbot)
+1. AI-Hub – Multi-functional AI Assistant
 
----
+An AI-powered application integrating multiple intelligent functionalities into a single platform.
 
-💻 Technical Skills
+🔗 "View Project on GitHub" (https://github.com/sravyapulipati2006-star/AI-Hub)
 
-- Programming Languages: Python, SQL
-- AI & Machine Learning: Machine Learning, Generative AI, Natural Language Processing
-- Data Analysis: NumPy, Pandas
-- Web Development: Streamlit, HTML, CSS
-- Database: SQL
-- Development Tools: Git, GitHub, VS Code
+2. Personal Finance Chatbot
 
----
+An interactive finance assistant designed to help users understand and manage personal financial information through an intelligent conversational interface.
 
-🎯 Areas of Interest
+🔗 "View Project on GitHub" (https://github.com/sravyapulipati2006-star/PersonalFinanceChatbot)
+
+3. Resume–Job Matching Tool
+
+An intelligent application designed to analyze resumes and compare candidate skills with job requirements to support career opportunities.
+
+🔗 "View My GitHub Repositories" (https://github.com/sravyapulipati2006-star?tab=repositories)
+
+🎯 Career Interests
 
 - Artificial Intelligence
 - Machine Learning
 - Generative AI
-- AI-Powered Applications
-- Intelligent Automation
-- Data Analytics
+- Natural Language Processing
+- AI Application Development
 
----
-
-🌱 Currently Working On
-
-- Strengthening my AI and Machine Learning fundamentals.
-- Building practical AI-powered applications.
-- Improving programming and problem-solving skills.
-- Exploring innovative technologies and real-world applications.
-
----
-
-📫 Connect With Me
+🔗 Connect With Me
 
 - GitHub: "@sravyapulipati2006-star" (https://github.com/sravyapulipati2006-star)
 
 ---
 
-💡 Learning | Building | Innovating with AI
-
-Turning ideas into intelligent solutions through technology.
-
-Thanks for visiting my profile! ⭐
+⭐ "Learning continuously, building intelligently, and turning ideas into real-world solutions."
