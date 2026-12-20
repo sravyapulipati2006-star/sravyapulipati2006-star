@@ -51,20 +51,20 @@ Development Tools & Technologies
 
 An AI-powered application integrating multiple intelligent functionalities into a single platform.
 
-"AI-Hub – Multi-functional AI Assistant" (https://github.com/sravyapulipati2006-star/AI-Hub)
+[AI-Hub – Multi-functional AI Assistant] (https://github.com/sravyapulipati2006-star/AI-Hub)
 
 
 2. Personal Finance Chatbot
 
 An interactive finance assistant designed to help users understand and manage personal financial information through an intelligent conversational interface.
 
-"Personal Finance Chatbot" (https://github.com/sravyapulipati2006-star/PersonalFinanceChatbot)
+[Personal Finance Chatbot](https://github.com/sravyapulipati2006-star/PersonalFinanceChatbot)
 
 3. Resume–Job Matching Tool
 
 An intelligent application designed to analyze resumes and compare candidate skills with job requirements to support career opportunities.
 
-"Resume–Job Matching Tool" (https://github.com/sravyapulipati2006-star?tab=repositories)
+[Resume–Job Matching Tool](https://github.com/sravyapulipati2006-star?tab=repositories)
 🎯 Career Interests
 
 - Artificial Intelligence
