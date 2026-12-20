@@ -1,16 +1,60 @@
-## Hi there 👋
+Hi, I'm Sravya! 👋
 
-<!--
-**sravyapulipati2006-star/sravyapulipati2006-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI/ML Developer | AI Enthusiast | Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about Artificial Intelligence, Machine Learning, and building innovative software applications that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring emerging technologies, developing AI-powered solutions, and continuously expanding my technical knowledge through hands-on projects.
+
+---
+
+🚀 Featured Projects
+
+- 🔹 "AI Hub – Multi-functional AI Assistant" (https://github.com/sravyapulipati2006-star/AI-Hub)
+- 🔹 "Resume–Job Matching Tool" (https://github.com/sravyapulipati2006-star/Resume-Job-Matching-Tool)
+- 🔹 "Personal Finance Chatbot" (https://github.com/sravyapulipati2006-star/PersonalFinanceChatbot)
+
+---
+
+💻 Technical Skills
+
+- Programming Languages: Python, SQL
+- AI & Machine Learning: Machine Learning, Generative AI, Natural Language Processing
+- Data Analysis: NumPy, Pandas
+- Web Development: Streamlit, HTML, CSS
+- Database: SQL
+- Development Tools: Git, GitHub, VS Code
+
+---
+
+🎯 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Generative AI
+- AI-Powered Applications
+- Intelligent Automation
+- Data Analytics
+
+---
+
+🌱 Currently Working On
+
+- Strengthening my AI and Machine Learning fundamentals.
+- Building practical AI-powered applications.
+- Improving programming and problem-solving skills.
+- Exploring innovative technologies and real-world applications.
+
+---
+
+📫 Connect With Me
+
+- GitHub: "@sravyapulipati2006-star" (https://github.com/sravyapulipati2006-star)
+
+---
+
+💡 Learning | Building | Innovating with AI
+
+Turning ideas into intelligent solutions through technology.
+
+Thanks for visiting my profile! ⭐
